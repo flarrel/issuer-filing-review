@@ -1,0 +1,16 @@
+#!/bin/sh
+set -eu
+
+repo=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+project=$(dirname "$repo")
+python="$project/.venv/bin/python"
+mkdir -p "$project/cache/tmp"
+export TMPDIR="$project/cache/tmp"
+if [ ! -x "$python" ]; then
+    python3 -m venv "$project/.venv"
+fi
+if ! cmp -s "$repo/requirements.txt" "$project/cache/installed-requirements.txt"; then
+    "$python" -m pip install --disable-pip-version-check --cache-dir "$project/cache/pip" -r "$repo/requirements.txt"
+    cp "$repo/requirements.txt" "$project/cache/installed-requirements.txt"
+fi
+exec "$python" "$repo/app.py" demo "$@"
