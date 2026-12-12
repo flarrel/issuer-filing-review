@@ -1,0 +1,163 @@
+[
+  {
+    "id": "2023",
+    "filed": "2024-04-01",
+    "accession": "0001558370-24-004465",
+    "url": "https://www.telkom.co.id/minio/show/data/lampiran/1711983536985_original_PERUSAHAAN_PERSEROAN_PERSERO_PT_TELEKOMUNIKASI_INDONESIA_TBK_20240401_20-F_EDGAR.pdf",
+    "sha256": "e5394d5051ec4d353ae44dfc3c0d3d6f0a6791b12528c8cd28511b18fe1fdd21",
+    "tables": [
+      {
+        "page": 209,
+        "years": [
+          2021,
+          2022,
+          2023,
+          null
+        ],
+        "rows": {
+          "revenue": "REVENUES",
+          "operating_profit": "OPERATING PROFIT",
+          "profit_before_tax": "PROFIT BEFORE INCOME TAX",
+          "profit": "PROFIT FOR THE YEAR",
+          "depreciation": "Depreciation and amortization expenses"
+        }
+      },
+      {
+        "page": 213,
+        "years": [
+          2021,
+          2022,
+          2023,
+          null
+        ],
+        "rows": {
+          "operating_cash": "Net cash provided by operating activities"
+        }
+      }
+    ],
+    "passages": [
+      26,
+      33,
+      38,
+      47,
+      50,
+      69,
+      72,
+      74,
+      84,
+      146,
+      180,
+      209,
+      213
+    ]
+  },
+  {
+    "id": "2024",
+    "filed": "2025-04-28",
+    "accession": "0001558370-25-005643",
+    "url": "https://www.telkom.co.id/minio/show/data/lampiran/1745858424240_original_PERUSAHAAN_PERSEROAN_PERSERO_PT_TELEKOMUNIKASI_INDONESIA_TBK_20250428_20-F_EDGAR.pdf",
+    "sha256": "d5b02b671265bd49a4d7dc1b342bf2225f71339497c5e2f3a56dc3dd52e65854",
+    "tables": [
+      {
+        "page": 218,
+        "years": [
+          2022,
+          2023,
+          2024,
+          null
+        ],
+        "rows": {
+          "revenue": "REVENUES",
+          "operating_profit": "OPERATING PROFIT",
+          "profit_before_tax": "PROFIT BEFORE INCOME TAX",
+          "profit": "PROFIT FOR THE YEAR",
+          "depreciation": "Depreciation and amortization expenses"
+        }
+      },
+      {
+        "page": 222,
+        "years": [
+          2022,
+          2023,
+          2024,
+          null
+        ],
+        "rows": {
+          "operating_cash": "Net cash provided by operating activities"
+        }
+      }
+    ],
+    "passages": [
+      32,
+      34,
+      35,
+      45,
+      46,
+      68,
+      69,
+      71,
+      72,
+      83,
+      107,
+      218,
+      222
+    ]
+  },
+  {
+    "id": "2025",
+    "filed": "2026-05-15",
+    "accession": "0001104659-26-062051",
+    "url": "https://www.telkom.co.id/minio/show/data/lampiran/1778861520611_original_PERUSAHAAN-PERSEROAN-PERSERO-PT-TELEKOMUNIKASI-INDONESIA-TBK-20260515-20-F-EDGAR.pdf",
+    "sha256": "3a819c1af0424d95a0378437529e48f0f3df008c96eeb387797879d4581757eb",
+    "tables": [
+      {
+        "page": 241,
+        "years": [
+          2023,
+          2024,
+          2025,
+          null
+        ],
+        "rows": {
+          "revenue": "REVENUES",
+          "operating_profit": "OPERATING PROFIT",
+          "profit_before_tax": "PROFIT BEFORE INCOME TAX",
+          "profit": "PROFIT FOR THE YEAR",
+          "depreciation": "Depreciation and amortization expenses"
+        }
+      },
+      {
+        "page": 245,
+        "years": [
+          2023,
+          2024,
+          2025,
+          null
+        ],
+        "rows": {
+          "operating_cash": "Net cash provided by operating activities"
+        }
+      }
+    ],
+    "passages": [
+      26,
+      35,
+      42,
+      47,
+      52,
+      66,
+      72,
+      76,
+      78,
+      108,
+      112,
+      119,
+      129,
+      146,
+      150,
+      234,
+      241,
+      245
+    ]
+  }
+]
